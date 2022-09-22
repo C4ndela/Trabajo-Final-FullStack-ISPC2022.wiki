@@ -1,2 +1,2 @@
-Welcome to the Trabajo-Final-FullStack-ISPC2022 wiki! Nos reunimos para definir las Issues. 
-En nuestra segunda reunion interactuamos sobre lo que queremos para nuestro proyecto y adelantamos sobre las Issues. 
+Welcome to the Trabajo-Final-FullStack-ISPC2022 wiki! Esta es nuestra segunda Reunión, en la primera nos encontramos para definir los proyectos prepuestos, se presentaron y se definieron las opciones. En esta segunda Reunión  nos reunimos para definir las Issues. 
+En nuestra segunda reunion interactuamos sobre lo que queremos para nuestro proyecto y adelantamos sobre las Issues.
