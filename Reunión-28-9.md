@@ -1,0 +1,1 @@
+En esta oportunidad nos reunimos para organizar y dividir las tareas en el grupo. Por otra parte también hablamos sobre como queremos que este organizada la página web, también sobre que elementos queremos utilizar en la misma :como botones, buscador, información, entre otros.
