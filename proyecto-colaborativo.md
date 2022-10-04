@@ -1,10 +1,10 @@
-cabe recordar que en el sprint dei 21/ 09 se agrego Cesar Hernan Ruscica, como colaborador al grupo programacion, integrandose de forma activa y colaborativa.
+cabe recordar que en el sprint del 21/09 se agrego Cesar Hernan Ruscica, como colaborador al grupo programacion, integrandose de forma activa y colaborativa.
 
 ****retrospectava sprint 0****
 # lo que salio bien: 
                     ## Las reuniones grupales, donde se pudo  escuchar a cada integrante del grupo y de esta manera trabajar.
                     ## la aceptacion de las tareas a realizar por cada integrante del equipo.
-                    ## los canales de dialogo es algo a destacar en el equipo, ya que se mantuvieron en todo momentoy siemore cion el equipo predispuesto 
+                    ## los canales de dialogo es algo a destacar en el equipo, ya que se mantuvieron en todo momento y siempre con el equipo predispuesto 
                     a colaborar.
 
 # lo que podemos mejorar:
