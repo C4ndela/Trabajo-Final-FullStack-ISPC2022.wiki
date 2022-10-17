@@ -1,4 +1,4 @@
-SPRINT 0:registros de meeting
+#  SPRINT 0:registros de meeting
 
  ##14/09,se Realiza el siguiente Sprint Plannig,a los fines de saber los requerimientos del cliente.
  ##21/09,se realiza el siguiente Sprint Planning, se crea el repositorio,y se plantean las nesecidades del cliente.
